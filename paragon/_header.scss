@@ -563,3 +563,20 @@
         border-radius: 0 !important;
     }
 }
+
+// Header controls above remove the browser outline (outline: none !important).
+// Keyboard focus must stay visible (WCAG 2.4.7); the doubled id outranks those rules.
+#root#root {
+    header,
+    .user-dropdown,
+    .nav-small-menu {
+        button,
+        a,
+        .dropdown-item {
+            &:focus-visible {
+                outline: 2px solid var(--pgn-color-primary-base) !important;
+                outline-offset: 2px;
+            }
+        }
+    }
+}
