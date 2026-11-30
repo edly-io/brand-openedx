@@ -118,6 +118,10 @@
                         color: var(--pgn-color-primary-base);
                         border-bottom-color: var(--pgn-color-primary-base);
                     }
+                    &:focus-visible {
+                        outline: 2px solid var(--pgn-color-primary-base);
+                        outline-offset: 4px;
+                    }
                 }
             }
             #main-content {
